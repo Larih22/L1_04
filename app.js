@@ -8,7 +8,7 @@ app.use(express.static("./app/public"));
 //configuar o ejs como mecanismo de renderização
 app.set("view engine","ejs");
 //configurar a pasta das views - html->ejs
-app.set("views","./app/views/pages");
+app.set("views","./app/views");
  
  
 //SEMPRE ANTES DA REQUISIÇÃO DAS ROTAS
